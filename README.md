@@ -44,7 +44,7 @@
 <h3 align="center">🚀 Libraries, Frameworks, & Databases</h3>
 
 <p align="center">
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=express,react,jquery,expo,bootstrap,flask,django,firebase,mongodb,sqlite,mysql,sqlserver,selenium,unity,godot,pygame,discordbots,dotnet&theme=dark&perline=9" alt="Technologies" />
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=express,react,next,jquery,expo,bootstrap,flask,django,prisma,supabase,firebase,mongodb,sqlite,mysql,sqlserver,selenium,unity,godot,pygame,discordbots,dotnet&theme=dark&perline=9" alt="Technologies" />
 </p>
 
 <h3 align="center">⚙️ Environment & Tools</h3>
