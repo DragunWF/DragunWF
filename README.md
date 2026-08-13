@@ -68,5 +68,5 @@
 <h2 align="center">📝 A Note on My Commit History</h2>
 
 <p align="center">
-My commit history comes from a habit of solving at least one programming problem every day on platforms like CodeWars and LeetCode through my competitive programming repository. Project work and experiments an also my git commit activity spike quite a bit. Of course, this profile doesn’t capture everything I code as some of my work lives on a separate GitHub account I use for my job as a software engineer.
+My commit history comes from a habit of solving at least one programming problem every day on platforms like CodeWars and LeetCode through my competitive programming repository. Project work and experiments an also make my git commit activity spike quite a bit. Of course, this profile doesn’t capture everything I code as some of my work lives on a separate GitHub account I use for my job as a software engineer.
 </p>
