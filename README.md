@@ -38,20 +38,33 @@
 
 <h3 align="center">🖥️ Programming, Scripting, & Markup Languages</h3>
 <p align="center">
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=py,java,cs,c,lua,js,typescript,css,html&theme=dark" alt="Programming, Scripting, and Markup Languages" />
+  <img src="https://skillicons.dev/icons?i=py,java,cs,c,lua,js,ts,css,html&theme=dark" alt="Programming, Scripting, and Markup Languages" />
 </p>
 
 <h3 align="center">🚀 Libraries, Frameworks, & Databases</h3>
-
 <p align="center">
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=express,react,next,jquery,expo,bootstrap,flask,django,prisma,supabase,firebase,mongodb,sqlite,mysql,sqlserver,selenium,unity,godot,pygame,discordbots,dotnet,salesforce&theme=dark&perline=9" alt="Technologies" />
+  <img src="https://skillicons.dev/icons?i=express,react,next,jquery,bootstrap,flask,django,prisma,supabase,firebase,mongodb,sqlite,mysql,selenium,unity,godot,discord,dotnet&theme=dark&perline=9" alt="Technologies" />
 </p>
 
 <h3 align="center">⚙️ Environment & Tools</h3>
-
 <p align="center">
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=git,github,nodejs,npm,androidstudio,postman,figma,render,netlify,vercel,vscode,visualstudio,windows,linux,ubuntu,apple,bash,powershell&theme=dark&perline=9" alt="Environment & Tools" />
+  <img src="https://skillicons.dev/icons?i=git,github,nodejs,npm,androidstudio,postman,figma,netlify,vercel,vscode,visualstudio,windows,linux,ubuntu,apple,bash,powershell&theme=dark&perline=9" alt="Environment & Tools" />
 </p>
+
+---
+
+<h3 align="center">☁️ Salesforce Developer Ecosystem</h3>
+
+<div align="center">
+
+| Area | Technologies & Capabilities |
+| :--- | :--- |
+| **Backend & Integrations** | `Apex` · `SOQL` · `SOSL` · `REST / SOAP APIs` |
+| **Frontend & Portals** | `Lightning Web Components (LWC)` · `Experience Cloud` · `Salesforce Multi-Framework` |
+| **AI & Automation** | `Agentforce` · `Einstein` · `Flow Builder` |
+| **Platform & Tooling** | `Security & Data Management` · `Salesforce CLI` |
+
+</div>
 
 ---
 
