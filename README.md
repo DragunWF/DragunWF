@@ -53,7 +53,7 @@
 
 ---
 
-<h3 align="center">☁️ Salesforce Developer Ecosystem</h3>
+<h2 align="center">☁️ Salesforce Developer Ecosystem</h2>
 
 <div align="center">
 
